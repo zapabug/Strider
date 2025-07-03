@@ -1,0 +1,41 @@
+# 🏍️ Project Strider
+
+**"Own Your Ride, Own Your Comms"**
+
+---
+
+## The Mission
+
+Project Strider is an open-source initiative to design, build, and program a superior, low-cost, helmet-mounted communication system for motorcyclists.
+
+Our goal is to prove that with modern tools like LLMs, accessible electronics, and 3D printing, an individual can create a feature-rich, robust, and affordable alternative to the overpriced and locked-down commercial headsets on the market.
+
+This project is built in the open. You can follow our progress and review the full design and build process in our project documentation.
+
+## Core Features
+
+The final Strider system will be a complete communication and utility hub for any rider:
+
+*   **Local Voice Mesh:** Real-time, offline voice chat with nearby riders using a self-healing Wi-Fi mesh network.
+*   **Nostr Integration:** Securely pair with other riders for a trip, send encrypted emergency alerts to trusted contacts (WOT), and fall back to Nostr DMs if you get separated from the group.
+*   **Bluetooth Control:** Connect to your phone to control music playback.
+*   **Ride Vlogging:** Record your ride with an onboard HD camera, saving directly to a MicroSD card.
+*   **Built to Last:** Housed in a custom, 3D-printed, waterproof enclosure.
+
+## Project Status: **Phase 0 - The First Prototype**
+
+We are currently in the initial build phase, focused on **"Prototype Zero."** The goal is to prove the most critical and challenging part of the project: the core voice-over-mesh link.
+
+The immediate next steps are:
+1.  Source the hardware components.
+2.  Assemble two identical prototypes on a breadboard.
+3.  Write and flash the initial firmware to test the voice communication.
+
+## Documentation Hub
+
+This repository is the central hub for all project planning and documentation.
+
+*   **[`Build.md`](./Build.md):** The master blueprint. This is the official Low-Level Design (LLD) for the entire project, including the final hardware components, firmware architecture, and mobile app features.
+*   **[`PROTOTYPE_CHECKLIST.md`](./PROTOTYPE_CHECKLIST.md):** The immediate shopping and setup list for our current build sprint.
+*   **[`planning.md`](./planning.md):** The complete project log, detailing our brainstorming process, key decisions, and pivots.
+*   **[`NOSTR_INTEGRATION_MEMO.md`](./NOSTR_INTEGRATION_MEMO.md):** A detailed plan for the advanced Nostr-based ride coordination features for the companion app.
